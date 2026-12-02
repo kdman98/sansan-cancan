@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  --ink: #252925;
+  --muted: #575e56;
+  --line: #cecfc3;
+  --paper: #faf8f1;
+  --link: #863a20;
+  font: 100%/1.6 "Inter", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--link); text-underline-offset: .23em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.shell { max-width: 61rem; padding: 0 clamp(1.25rem, 5vw, 4rem) 4rem; margin: auto; }
+.mast { display: flex; align-items: center; min-height: 4.6rem; border-bottom: 1px solid var(--ink); }
+.brand { font-weight: 760; letter-spacing: -.04em; color: var(--ink); text-decoration: none; }
+.brand::before { content: ""; display: inline-block; width: .72em; height: .72em; border: .18em solid #a54c2c; border-radius: 50%; vertical-align: -.055em; margin-right: .5em; }
+.display { font: 500 clamp(3rem, 9vw, 6rem)/1.07 Georgia, serif; letter-spacing: -.065em; margin: .9em 0 .52em; }
+.games { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.game { display: flex; align-items: center; gap: clamp(1.1rem, 3.6vw, 2.5rem); padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+.game img { display: block; width: clamp(4.4rem, 12vw, 7rem); height: auto; aspect-ratio: 1; border-radius: 18%; }
+.game h2 { font: 550 clamp(1.55rem, 4vw, 2.35rem)/1.15 Georgia, serif; letter-spacing: -.035em; margin: 0 0 .45rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; }
+.actions a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.document { max-width: 44rem; margin: 0 auto; overflow-wrap: anywhere; }
+.document header { margin: 3rem 0 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.document h1 { font: 500 clamp(2.4rem, 7vw, 4.25rem)/1.07 Georgia, serif; letter-spacing: -.045em; margin: .25em 0; }
+.document header p { color: var(--muted); margin: .3rem 0; }
+.document h2 { font-size: 1.28rem; letter-spacing: -.015em; line-height: 1.3; margin: 2.3rem 0 .6rem; }
+.document p, .document li { line-height: 1.7; }
+.document footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.2rem; }
+.document nav { display: flex; gap: 1.2rem; }
+.document hr { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
+@media (max-width: 32rem) {
+  .mast { min-height: 3.75rem; }
+  .game { align-items: flex-start; }
+  .actions { column-gap: 1rem; }
+}
